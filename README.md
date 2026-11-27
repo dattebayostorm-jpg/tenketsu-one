@@ -38,12 +38,13 @@ Android 7.0 or newer. This is a test build that isn't on the Play Store yet, so 
 
 ## Brains (API keys)
 
-It works **without any keys**, on a free brain for chat only. To let it use apps, the browser and files, add a **free Groq key**:
+It works **without any keys**, on a free brain for chat only. To let it use apps, the browser and files, add **two free keys**. Tenketsu One also reminds you in its first reply:
 
-1. Get a key at <https://console.groq.com/keys>.
-2. Open `http://localhost:18765/v2/` → **Settings → Brains → Add key**.
+1. **NVIDIA** (main brain): <https://build.nvidia.com> → *Get API Key*.
+2. **Google Gemini** (eyes, so it can see your screen): <https://aistudio.google.com/apikey> → *Create API key*.
+3. Open `http://localhost:18765/v2/` → **Settings → Brains → Add key** for each.
 
-Keys stay on your computer. Gemini, NVIDIA, OpenRouter and others work the same way.
+Keys stay on your computer. Groq, OpenRouter and others work the same way.
 
 ## Safety
 

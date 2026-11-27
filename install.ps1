@@ -143,7 +143,8 @@ function Install-Jarvis {
     Write-Host ""
     Say "Tenketsu One is installed." Green
     Say "Open it any time from the Tenketsu One icon on your Desktop  ->  http://localhost:$Port" Green
-    Say "It works without keys. For more power (apps, browser, files) add a free Groq key: http://localhost:$Port/v2/ -> Settings -> Brains (keys stay on this PC)." DarkGray
+    Say "It works without keys. To unlock apps, browser and files, add two free keys in http://localhost:$Port/v2/ -> Settings -> Brains:" DarkGray
+    Say "  NVIDIA: build.nvidia.com   |   Google Gemini: aistudio.google.com/apikey   (keys stay on this PC)" DarkGray
     Write-Host ""
     if ($env:JARVIS_NO_START -ne "1") { Start-Process -FilePath $launcher -WorkingDirectory $Root }
 }
