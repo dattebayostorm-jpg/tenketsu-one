@@ -2,6 +2,8 @@
 
 **A personal AI assistant for Windows that can actually use your computer.** It chats, and it can also work inside your apps, your Chrome, your files and the web for you, while asking first before anything risky.
 
+🌐 **Website and step-by-step guide: [tenketsusystems.gt.tc](https://tenketsusystems.gt.tc)**
+
 ## Install (Windows 10 / 11)
 
 Open **PowerShell** and paste:
