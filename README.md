@@ -15,6 +15,16 @@ irm https://github.com/dattebayostorm-jpg/tenketsu-one/releases/latest/download/
 - It installs to `%LOCALAPPDATA%\Tenketsu\JARVIS` and adds a **Tenketsu One** shortcut to your Desktop.
 - It opens in your browser at `http://localhost:18765`.
 
+## Android app (optional)
+
+Talk to Tenketsu One from your phone, by voice or text. It can also do things on the phone itself: alarms, timers, reminders, calls and messages (it drafts them and you tap send), directions, music, the flashlight.
+
+1. On your phone, download **[TenketsuOne-Android-2.2.apk](https://github.com/dattebayostorm-jpg/tenketsu-one/releases/latest/download/TenketsuOne-Android-2.2.apk)** and open it. Android will ask you to allow installing from your browser.
+2. On your PC, tell Tenketsu One **"phone remote on"**. It shows an address and an 8-character code.
+3. Type both into the app. That's it: the phone remembers the PC.
+
+Android 7.0 or newer. This is a test build that isn't on the Play Store yet, so Play Protect may warn about an unknown app. The wake word is "Hey JARVIS". It's off by default, runs fully on the phone, and you can turn it on in the app's settings.
+
 ## What it can do
 
 - **Chat**, with web search, deep research, documents, images and code.
