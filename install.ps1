@@ -30,7 +30,7 @@ function Install-Jarvis {
 
     function Say($t, $c = "Gray") { Write-Host "  $t" -ForegroundColor $c }
     Write-Host ""
-    Write-Host "  J A R V I S   installer  -  Tenketsu Systems" -ForegroundColor Cyan
+    Write-Host "  T E N K E T S U   O N E   installer" -ForegroundColor Cyan
     Write-Host ""
 
     if ($env:OS -ne "Windows_NT") { Say "Tenketsu One needs Windows 10 or 11." Red; return }
