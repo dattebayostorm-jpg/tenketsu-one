@@ -2,7 +2,9 @@
 
 **A personal AI assistant for Windows, macOS and Linux that can actually use your computer.** It chats, and it can also work inside your apps, your Chrome, your files and the web for you, while asking first before anything risky.
 
-🌐 **Website and step-by-step guide: [tenketsusystems.gt.tc](https://tenketsusystems.gt.tc)**
+Made by **[Tenketsu Systems](https://dattebayostorm-jpg.github.io/about.html)**, an AI lab in Hyderabad, India, founded by 13-year-old **K Udith**.
+
+🌐 **Website and step-by-step guide: [dattebayostorm-jpg.github.io](https://dattebayostorm-jpg.github.io/)**
 
 ## Install (Windows 10 / 11)
 
