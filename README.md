@@ -65,7 +65,7 @@ Android 7.0 or newer. This is a test build that isn't on the Play Store yet, so 
 
 ## Brains (API keys)
 
-It works **without any keys**, on a free brain for chat only. To let it use apps, the browser and files, add **two free keys**. Tenketsu One also reminds you in its first reply:
+To chat and to let it use apps, the browser and files, add **two free keys** (about 2 minutes). Without a key it falls back to a shared free AI, which is slow and, as of 18 December 2026, often not answering. Tenketsu One also reminds you in its first reply:
 
 1. **NVIDIA** (main brain): <https://build.nvidia.com> → *Get API Key*.
 2. **Google Gemini** (eyes, so it can see your screen): <https://aistudio.google.com/apikey> → *Create API key*.

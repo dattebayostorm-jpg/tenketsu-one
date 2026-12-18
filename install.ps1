@@ -136,6 +136,8 @@ function Install-Jarvis {
             $lnk.TargetPath = $launcher
             $lnk.WorkingDirectory = $Root
             $lnk.Description = "Tenketsu One - your AI assistant"
+            $ico = Join-Path $App "web\icons\tenketsu.ico"
+            if (Test-Path $ico) { $lnk.IconLocation = $ico }
             $lnk.Save()
         } catch {}
     }
